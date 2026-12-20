@@ -1,6 +1,8 @@
 [project]
 name = "hw-probe"
 version = "0.3.0"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 description = "GPU hardware probe agent: LangGraph multi-agent + ReAct, uv-managed"
 readme = "README.md"
 requires-python = ">=3.11"
